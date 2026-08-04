@@ -1,0 +1,11 @@
+From: "Security Team" <security@secure.example>
+To: user@example.com
+Subject: Urgent: Verify your account immediately
+Date: Tue, 04 Aug 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Authentication-Results: mx.example.com spf=fail dkim=fail dmarc=fail
+
+Your account has been locked. Click here to verify your account immediately.
+Visit https://evil.example/verify?user=123
+Attachment: invoice.exe
